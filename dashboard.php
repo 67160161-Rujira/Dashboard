@@ -4,7 +4,7 @@
 // ตั้งค่าการเชื่อมต่อฐานข้อมูล
 $DB_HOST = 'localhost';
 $DB_USER = 's67160161';
-$DB_PASS = 'EphwV9u';
+$DB_PASS = '6EphwV9u';
 $DB_NAME = 's67160161';
 
 $mysqli = new mysqli($DB_HOST, $DB_USER, $DB_PASS, $DB_NAME);
